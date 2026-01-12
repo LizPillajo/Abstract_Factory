@@ -1,0 +1,169 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pllso\\OneDrive - Universidad Central del Ecuador\\Clases\\06 Nov24-Mar25\\Arquitectura de Software\\Semana10 -DTO DAO AF\\AbstractFactoryConsola\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{96E7D145-4F33-4CE8-B87D-6A1E72AD3F28}|AbstractFactoryConsola\\AbstractFactoryConsola.csproj|C:\\Users\\pllso\\OneDrive - Universidad Central del Ecuador\\Clases\\06 Nov24-Mar25\\Arquitectura de Software\\Semana10 -DTO DAO AF\\AbstractFactoryConsola\\abstractfactoryconsola\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E7D145-4F33-4CE8-B87D-6A1E72AD3F28}|AbstractFactoryConsola\\AbstractFactoryConsola.csproj|solutionrelative:abstractfactoryconsola\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E7D145-4F33-4CE8-B87D-6A1E72AD3F28}|AbstractFactoryConsola\\AbstractFactoryConsola.csproj|c:\\users\\pllso\\onedrive - universidad central del ecuador\\clases\\06 nov24-mar25\\arquitectura de software\\semana10 -dto dao af\\abstractfactoryconsola\\abstractfactoryconsola\\classes\\pizzeriaitaliana.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E7D145-4F33-4CE8-B87D-6A1E72AD3F28}|AbstractFactoryConsola\\AbstractFactoryConsola.csproj|solutionrelative:abstractfactoryconsola\\classes\\pizzeriaitaliana.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E7D145-4F33-4CE8-B87D-6A1E72AD3F28}|AbstractFactoryConsola\\AbstractFactoryConsola.csproj|C:\\Users\\pllso\\OneDrive - Universidad Central del Ecuador\\Clases\\06 Nov24-Mar25\\Arquitectura de Software\\Semana10 -DTO DAO AF\\AbstractFactoryConsola\\abstractfactoryconsola\\classes\\pizzaclasica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E7D145-4F33-4CE8-B87D-6A1E72AD3F28}|AbstractFactoryConsola\\AbstractFactoryConsola.csproj|solutionrelative:abstractfactoryconsola\\classes\\pizzaclasica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E7D145-4F33-4CE8-B87D-6A1E72AD3F28}|AbstractFactoryConsola\\AbstractFactoryConsola.csproj|C:\\Users\\pllso\\OneDrive - Universidad Central del Ecuador\\Clases\\06 Nov24-Mar25\\Arquitectura de Software\\Semana10 -DTO DAO AF\\AbstractFactoryConsola\\abstractfactoryconsola\\classes\\pizza.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E7D145-4F33-4CE8-B87D-6A1E72AD3F28}|AbstractFactoryConsola\\AbstractFactoryConsola.csproj|solutionrelative:abstractfactoryconsola\\classes\\pizza.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E7D145-4F33-4CE8-B87D-6A1E72AD3F28}|AbstractFactoryConsola\\AbstractFactoryConsola.csproj|C:\\Users\\pllso\\OneDrive - Universidad Central del Ecuador\\Clases\\06 Nov24-Mar25\\Arquitectura de Software\\Semana10 -DTO DAO AF\\AbstractFactoryConsola\\abstractfactoryconsola\\classes\\pizzeria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E7D145-4F33-4CE8-B87D-6A1E72AD3F28}|AbstractFactoryConsola\\AbstractFactoryConsola.csproj|solutionrelative:abstractfactoryconsola\\classes\\pizzeria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E7D145-4F33-4CE8-B87D-6A1E72AD3F28}|AbstractFactoryConsola\\AbstractFactoryConsola.csproj|C:\\Users\\pllso\\OneDrive - Universidad Central del Ecuador\\Clases\\06 Nov24-Mar25\\Arquitectura de Software\\Semana10 -DTO DAO AF\\AbstractFactoryConsola\\abstractfactoryconsola\\classes\\pizzanapolitana.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E7D145-4F33-4CE8-B87D-6A1E72AD3F28}|AbstractFactoryConsola\\AbstractFactoryConsola.csproj|solutionrelative:abstractfactoryconsola\\classes\\pizzanapolitana.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E7D145-4F33-4CE8-B87D-6A1E72AD3F28}|AbstractFactoryConsola\\AbstractFactoryConsola.csproj|C:\\Users\\pllso\\OneDrive - Universidad Central del Ecuador\\Clases\\06 Nov24-Mar25\\Arquitectura de Software\\Semana10 -DTO DAO AF\\AbstractFactoryConsola\\abstractfactoryconsola\\classes\\empanadacapresse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E7D145-4F33-4CE8-B87D-6A1E72AD3F28}|AbstractFactoryConsola\\AbstractFactoryConsola.csproj|solutionrelative:abstractfactoryconsola\\classes\\empanadacapresse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E7D145-4F33-4CE8-B87D-6A1E72AD3F28}|AbstractFactoryConsola\\AbstractFactoryConsola.csproj|C:\\Users\\pllso\\OneDrive - Universidad Central del Ecuador\\Clases\\06 Nov24-Mar25\\Arquitectura de Software\\Semana10 -DTO DAO AF\\AbstractFactoryConsola\\abstractfactoryconsola\\classes\\empanada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E7D145-4F33-4CE8-B87D-6A1E72AD3F28}|AbstractFactoryConsola\\AbstractFactoryConsola.csproj|solutionrelative:abstractfactoryconsola\\classes\\empanada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96E7D145-4F33-4CE8-B87D-6A1E72AD3F28}|AbstractFactoryConsola\\AbstractFactoryConsola.csproj|C:\\Users\\pllso\\OneDrive - Universidad Central del Ecuador\\Clases\\06 Nov24-Mar25\\Arquitectura de Software\\Semana10 -DTO DAO AF\\AbstractFactoryConsola\\abstractfactoryconsola\\classes\\empanadadeviento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96E7D145-4F33-4CE8-B87D-6A1E72AD3F28}|AbstractFactoryConsola\\AbstractFactoryConsola.csproj|solutionrelative:abstractfactoryconsola\\classes\\empanadadeviento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PizzaNapolitana.cs",
+              "DocumentMoniker": "C:\\Users\\pllso\\OneDrive - Universidad Central del Ecuador\\Clases\\06 Nov24-Mar25\\Arquitectura de Software\\Semana10 -DTO DAO AF\\AbstractFactoryConsola\\AbstractFactoryConsola\\Classes\\PizzaNapolitana.cs",
+              "RelativeDocumentMoniker": "AbstractFactoryConsola\\Classes\\PizzaNapolitana.cs",
+              "ToolTip": "C:\\Users\\pllso\\OneDrive - Universidad Central del Ecuador\\Clases\\06 Nov24-Mar25\\Arquitectura de Software\\Semana10 -DTO DAO AF\\AbstractFactoryConsola\\AbstractFactoryConsola\\Classes\\PizzaNapolitana.cs",
+              "RelativeToolTip": "AbstractFactoryConsola\\Classes\\PizzaNapolitana.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T00:22:47.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmpanadaCapresse.cs",
+              "DocumentMoniker": "C:\\Users\\pllso\\OneDrive - Universidad Central del Ecuador\\Clases\\06 Nov24-Mar25\\Arquitectura de Software\\Semana10 -DTO DAO AF\\AbstractFactoryConsola\\AbstractFactoryConsola\\Classes\\EmpanadaCapresse.cs",
+              "RelativeDocumentMoniker": "AbstractFactoryConsola\\Classes\\EmpanadaCapresse.cs",
+              "ToolTip": "C:\\Users\\pllso\\OneDrive - Universidad Central del Ecuador\\Clases\\06 Nov24-Mar25\\Arquitectura de Software\\Semana10 -DTO DAO AF\\AbstractFactoryConsola\\AbstractFactoryConsola\\Classes\\EmpanadaCapresse.cs",
+              "RelativeToolTip": "AbstractFactoryConsola\\Classes\\EmpanadaCapresse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T00:20:21.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EmpanadaDeViento.cs",
+              "DocumentMoniker": "C:\\Users\\pllso\\OneDrive - Universidad Central del Ecuador\\Clases\\06 Nov24-Mar25\\Arquitectura de Software\\Semana10 -DTO DAO AF\\AbstractFactoryConsola\\AbstractFactoryConsola\\Classes\\EmpanadaDeViento.cs",
+              "RelativeDocumentMoniker": "AbstractFactoryConsola\\Classes\\EmpanadaDeViento.cs",
+              "ToolTip": "C:\\Users\\pllso\\OneDrive - Universidad Central del Ecuador\\Clases\\06 Nov24-Mar25\\Arquitectura de Software\\Semana10 -DTO DAO AF\\AbstractFactoryConsola\\AbstractFactoryConsola\\Classes\\EmpanadaDeViento.cs",
+              "RelativeToolTip": "AbstractFactoryConsola\\Classes\\EmpanadaDeViento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T00:18:31.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Empanada.cs",
+              "DocumentMoniker": "C:\\Users\\pllso\\OneDrive - Universidad Central del Ecuador\\Clases\\06 Nov24-Mar25\\Arquitectura de Software\\Semana10 -DTO DAO AF\\AbstractFactoryConsola\\AbstractFactoryConsola\\Classes\\Empanada.cs",
+              "RelativeDocumentMoniker": "AbstractFactoryConsola\\Classes\\Empanada.cs",
+              "ToolTip": "C:\\Users\\pllso\\OneDrive - Universidad Central del Ecuador\\Clases\\06 Nov24-Mar25\\Arquitectura de Software\\Semana10 -DTO DAO AF\\AbstractFactoryConsola\\AbstractFactoryConsola\\Classes\\Empanada.cs",
+              "RelativeToolTip": "AbstractFactoryConsola\\Classes\\Empanada.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T00:18:28.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PizzeriaItaliana.cs",
+              "DocumentMoniker": "C:\\Users\\pllso\\OneDrive - Universidad Central del Ecuador\\Clases\\06 Nov24-Mar25\\Arquitectura de Software\\Semana10 -DTO DAO AF\\AbstractFactoryConsola\\AbstractFactoryConsola\\Classes\\PizzeriaItaliana.cs",
+              "RelativeDocumentMoniker": "AbstractFactoryConsola\\Classes\\PizzeriaItaliana.cs",
+              "ToolTip": "C:\\Users\\pllso\\OneDrive - Universidad Central del Ecuador\\Clases\\06 Nov24-Mar25\\Arquitectura de Software\\Semana10 -DTO DAO AF\\AbstractFactoryConsola\\AbstractFactoryConsola\\Classes\\PizzeriaItaliana.cs",
+              "RelativeToolTip": "AbstractFactoryConsola\\Classes\\PizzeriaItaliana.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T00:17:52.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PizzaClasica.cs",
+              "DocumentMoniker": "C:\\Users\\pllso\\OneDrive - Universidad Central del Ecuador\\Clases\\06 Nov24-Mar25\\Arquitectura de Software\\Semana10 -DTO DAO AF\\AbstractFactoryConsola\\AbstractFactoryConsola\\Classes\\PizzaClasica.cs",
+              "RelativeDocumentMoniker": "AbstractFactoryConsola\\Classes\\PizzaClasica.cs",
+              "ToolTip": "C:\\Users\\pllso\\OneDrive - Universidad Central del Ecuador\\Clases\\06 Nov24-Mar25\\Arquitectura de Software\\Semana10 -DTO DAO AF\\AbstractFactoryConsola\\AbstractFactoryConsola\\Classes\\PizzaClasica.cs",
+              "RelativeToolTip": "AbstractFactoryConsola\\Classes\\PizzaClasica.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T00:17:03.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Pizza.cs",
+              "DocumentMoniker": "C:\\Users\\pllso\\OneDrive - Universidad Central del Ecuador\\Clases\\06 Nov24-Mar25\\Arquitectura de Software\\Semana10 -DTO DAO AF\\AbstractFactoryConsola\\AbstractFactoryConsola\\Classes\\Pizza.cs",
+              "RelativeDocumentMoniker": "AbstractFactoryConsola\\Classes\\Pizza.cs",
+              "ToolTip": "C:\\Users\\pllso\\OneDrive - Universidad Central del Ecuador\\Clases\\06 Nov24-Mar25\\Arquitectura de Software\\Semana10 -DTO DAO AF\\AbstractFactoryConsola\\AbstractFactoryConsola\\Classes\\Pizza.cs",
+              "RelativeToolTip": "AbstractFactoryConsola\\Classes\\Pizza.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T00:16:31.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Pizzeria.cs",
+              "DocumentMoniker": "C:\\Users\\pllso\\OneDrive - Universidad Central del Ecuador\\Clases\\06 Nov24-Mar25\\Arquitectura de Software\\Semana10 -DTO DAO AF\\AbstractFactoryConsola\\AbstractFactoryConsola\\Classes\\Pizzeria.cs",
+              "RelativeDocumentMoniker": "AbstractFactoryConsola\\Classes\\Pizzeria.cs",
+              "ToolTip": "C:\\Users\\pllso\\OneDrive - Universidad Central del Ecuador\\Clases\\06 Nov24-Mar25\\Arquitectura de Software\\Semana10 -DTO DAO AF\\AbstractFactoryConsola\\AbstractFactoryConsola\\Classes\\Pizzeria.cs",
+              "RelativeToolTip": "AbstractFactoryConsola\\Classes\\Pizzeria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T00:16:05.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pllso\\OneDrive - Universidad Central del Ecuador\\Clases\\06 Nov24-Mar25\\Arquitectura de Software\\Semana10 -DTO DAO AF\\AbstractFactoryConsola\\AbstractFactoryConsola\\Program.cs",
+              "RelativeDocumentMoniker": "AbstractFactoryConsola\\Program.cs",
+              "ToolTip": "C:\\Users\\pllso\\OneDrive - Universidad Central del Ecuador\\Clases\\06 Nov24-Mar25\\Arquitectura de Software\\Semana10 -DTO DAO AF\\AbstractFactoryConsola\\AbstractFactoryConsola\\Program.cs",
+              "RelativeToolTip": "AbstractFactoryConsola\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T00:13:37.905Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
